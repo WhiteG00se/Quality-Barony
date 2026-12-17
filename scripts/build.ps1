@@ -1,3 +1,4 @@
+#Requires -PSEdition Desktop
 [CmdletBinding()]
 param()
 
